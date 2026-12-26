@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commercial Visual References"
+  short_description: "Build a director’s reference board from a commercial brief"
+  default_prompt: "Use $commercial-visual-references to research this spot, build an annotated visual board, and show how to test the hardest shot."
